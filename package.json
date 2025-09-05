@@ -1,0 +1,24 @@
+{
+  "name": "flashloan-arbitrage-simple",
+  "version": "1.0.0",
+  "description": "Mainnet-ready flashloan arbitrage system",
+  "scripts": {
+    "start:bot": "cd bot && node index.js",
+    "start:dashboard": "cd dashboard && npm run dev",
+    "build:dashboard": "cd dashboard && npm run build",
+    "package": "zip -r flashloan-arbitrage-simple.zip . -x &quot;node_modules/*&quot; &quot;*/node_modules/*&quot;"
+  },
+  "keywords": [
+    "ethereum",
+    "flashloan",
+    "arbitrage",
+    "defi",
+    "trading"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
